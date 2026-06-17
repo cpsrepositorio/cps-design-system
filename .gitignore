@@ -12,3 +12,5 @@ node_modules
 npm-debug.log
 pids
 run
+npm.config
+desktop.ini
